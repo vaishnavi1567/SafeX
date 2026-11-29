@@ -8,7 +8,7 @@ const PORT = 5000;
 app.use(express.json());
 
 app.get("/", (req, res) => {
-    res.send("Project X Backend is running!");
+    res.send("safeX Backend is running!");
 });
 
 app.listen(PORT, () => {
